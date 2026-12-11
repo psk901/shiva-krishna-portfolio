@@ -4,9 +4,9 @@ Personal portfolio for GitHub user [psk901](https://github.com/psk901). Built wi
 
 ## Featured project: Puppi
 
-Puppi is an Android voice-assistant and phone-automation app represented by the uploaded debug APK. APK inspection confirms an accessibility-service command engine, floating assistant UI, voice interaction, embedded Python 3.11 runtime (Chaquopy), JavaScript execution, saved macros, schedules, event triggers, reminders, screen-text reading and notification-related workflows. The APK includes internal `com.phonebot.app` components and is linked to the [PhoneBot source repository](https://github.com/psk901/phonebot).
+Puppi is an Android voice-assistant and phone-automation app represented by the uploaded debug APK. APK inspection confirms an accessibility-service command engine, floating assistant UI, voice interaction, embedded Python 3.11 runtime (Chaquopy), JavaScript execution, saved macros, schedules, event triggers, reminders, screen-text reading and notification-related workflows. The APK is showcased separately from its source repository. Visitors can contact Shiva through [LinkedIn](https://www.linkedin.com/in/shiva-krishna-pallety/) to request an APK copy.
 
-Note: the portfolio currently links to the source project; the APK binary itself has not yet been published as a public download asset.
+Note: the portfolio currently links to the source project; the APK binary is intentionally not a public direct download; interested visitors can request it through LinkedIn.
 
 ## Deploy free on Netlify
 1. Sign in at https://app.netlify.com/ with GitHub.
